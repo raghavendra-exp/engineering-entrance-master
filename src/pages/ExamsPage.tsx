@@ -1,41 +1,43 @@
 import React, { useState, useEffect } from 'react';
 import { useApp } from '../context/AppContext';
 import { EXAMS_DATA } from '../data/exams';
-import type { ExamLevel, ExamStatus, AdmissionCategory } from '../types';
+import type { ExamStatus } from '../types';
 import {
-  Award,
   Search,
   Filter,
-  CheckCircle2,
   ExternalLink,
   Calendar,
-  Clock,
-  BookOpen,
   ArrowRight,
-  Scale,
-  Sparkles,
-  ShieldCheck,
-  Building
+  Scale
 } from 'lucide-react';
 
 export const ExamsPage: React.FC = () => {
-  const { language, navigate, setBreadcrumbs } = useApp();
+  const { language, navigate, setBreadcrumbs, currentRoute } = useApp();
 
   const [search, setSearch] = useState('');
   const [levelFilter, setLevelFilter] = useState<string>('all');
   const [categoryFilter, setCategoryFilter] = useState<string>('all');
   const [stateFilter, setStateFilter] = useState<string>('all');
+  const [yearFilter, setYearFilter] = useState<string>('2027');
 
   useEffect(() => {
+    const queryPart = currentRoute.split('?')[1] || '';
+    const params = new URLSearchParams(queryPart);
+    const tab = params.get('tab');
+    if (tab && ['all', 'national', 'state', 'university', 'science-institute'].includes(tab)) {
+      setLevelFilter(tab);
+    }
+
     setBreadcrumbs([
       { label: 'Home', hindiLabel: 'होम', route: 'home' },
       { label: 'All Engineering Entrance Exams', hindiLabel: 'सभी इंजीनियरिंग प्रवेश परीक्षाएं', route: 'exams' }
     ]);
-  }, [setBreadcrumbs]);
+  }, [currentRoute, setBreadcrumbs]);
 
   const allStates = Array.from(new Set(EXAMS_DATA.map(e => e.state).filter(Boolean))) as string[];
 
   const filteredExams = EXAMS_DATA.filter(exam => {
+    if (yearFilter !== 'all' && exam.year !== yearFilter) return false;
     if (levelFilter !== 'all' && exam.level !== levelFilter) return false;
     if (categoryFilter !== 'all' && exam.category !== categoryFilter) return false;
     if (stateFilter !== 'all' && exam.state !== stateFilter) return false;
@@ -61,6 +63,8 @@ export const ExamsPage: React.FC = () => {
       case 'RESULT DECLARED':
       case 'COUNSELLING':
         return 'bg-purple-100 text-purple-800 dark:bg-purple-950/60 dark:text-purple-300 border-purple-500/30';
+      case 'APPLICATION CLOSED':
+        return 'bg-orange-100 text-orange-800 dark:bg-orange-950/60 dark:text-orange-300 border-orange-500/30';
       case 'JEE-BASED ADMISSION':
         return 'bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300 border-amber-500/30';
       default:
@@ -142,6 +146,17 @@ export const ExamsPage: React.FC = () => {
           </div>
 
           <select
+            value={yearFilter}
+            onChange={e => setYearFilter(e.target.value)}
+            className="px-2.5 py-1.5 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200 font-semibold"
+          >
+            <option value="2027">2027 (Current Cycle)</option>
+            <option value="2026">2026 (Archive)</option>
+            <option value="2025">2025 (Archive)</option>
+            <option value="all">All Versions</option>
+          </select>
+
+          <select
             value={categoryFilter}
             onChange={e => setCategoryFilter(e.target.value)}
             className="px-2.5 py-1.5 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200"
@@ -187,7 +202,7 @@ export const ExamsPage: React.FC = () => {
                       {exam.level.toUpperCase()} {exam.state ? `• ${exam.state}` : ''}
                     </span>
                     <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-tight">
-                      {exam.shortName}
+                      {exam.shortName} <span className="text-xs font-semibold text-slate-400">({exam.year})</span>
                     </h3>
                   </div>
 

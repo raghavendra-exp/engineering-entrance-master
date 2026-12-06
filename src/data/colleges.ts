@@ -28,7 +28,7 @@ export const COLLEGES_DATA: College[] = [
       { branch: 'Mechanical Engineering', category: 'OPEN', quota: 'AI', openingRank: 650, closingRank: 1680, year: '2025', round: 'Round 5' }
     ],
     source: 'JoSAA Official Allotment Archives & IITB Official Placement Report',
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'iit-delhi',
@@ -56,7 +56,7 @@ export const COLLEGES_DATA: College[] = [
       { branch: 'Electrical Engineering', category: 'OPEN', quota: 'AI', openingRank: 280, closingRank: 620, year: '2025', round: 'Round 5' }
     ],
     source: 'JoSAA Official Cutoff Records',
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'iit-madras',
@@ -84,7 +84,7 @@ export const COLLEGES_DATA: College[] = [
       { branch: 'Aerospace Engineering', category: 'OPEN', quota: 'AI', openingRank: 1200, closingRank: 3200, year: '2025', round: 'Round 5' }
     ],
     source: 'NIRF Official Data & JoSAA Archives',
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
 
   // ==================== NITs ====================
@@ -114,7 +114,7 @@ export const COLLEGES_DATA: College[] = [
       { branch: 'Computer Science and Engineering', category: 'OPEN', quota: 'HS', openingRank: 1200, closingRank: 4400, year: '2025', round: 'Round 5' }
     ],
     source: 'JoSAA Cutoff Portal',
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'nit-surathkal',
@@ -141,7 +141,7 @@ export const COLLEGES_DATA: College[] = [
       { branch: 'Information Technology', category: 'OPEN', quota: 'OS', openingRank: 2200, closingRank: 3400, year: '2025', round: 'Round 5' }
     ],
     source: 'JoSAA Archive Data',
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
 
   // ==================== IIITs ====================
@@ -170,7 +170,7 @@ export const COLLEGES_DATA: College[] = [
       { branch: 'Electronics and Communication Engineering', category: 'OPEN', quota: 'AI', openingRank: 1500, closingRank: 3800, year: '2025', round: 'Round 3' }
     ],
     source: 'IIIT Hyderabad Official Admissions Division',
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'iiit-allahabad',
@@ -197,7 +197,7 @@ export const COLLEGES_DATA: College[] = [
       { branch: 'Electronics and Communication Engineering', category: 'OPEN', quota: 'AI', openingRank: 6500, closingRank: 10400, year: '2025', round: 'Round 5' }
     ],
     source: 'JoSAA Cutoff Records',
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
 
   // ==================== BITS PILANI CAMPUSES ====================
@@ -227,7 +227,7 @@ export const COLLEGES_DATA: College[] = [
       { branch: 'B.E. Mechanical', category: 'OPEN', quota: 'AI', openingRank: 245, closingRank: 254, year: '2025', round: 'Iteration 5' }
     ],
     source: 'BITS Pilani Official Admission Iteration Records',
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
 
   // ==================== TOP STATE & AUTONOMOUS UNIVERSITIES ====================
@@ -256,7 +256,7 @@ export const COLLEGES_DATA: College[] = [
       { branch: 'Computer Science and Engineering', category: 'OPEN', quota: 'Outside Delhi (15%)', openingRank: 1800, closingRank: 4200, year: '2025', round: 'Round 5' }
     ],
     source: 'JAC Delhi Cutoff Archives',
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'jadavpur-university',
@@ -284,7 +284,7 @@ export const COLLEGES_DATA: College[] = [
       { branch: 'Electronics and Telecommunication', category: 'OPEN', quota: 'WB Domicile', openingRank: 110, closingRank: 320, year: '2025', round: 'Round 3' }
     ],
     source: 'WBJEEB Official Counselling Cutoffs',
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'coep-pune',
@@ -311,7 +311,7 @@ export const COLLEGES_DATA: College[] = [
       { branch: 'Electronics and Telecommunication', category: 'GOPENS', quota: 'Maharashtra State', openingRank: 99.30, closingRank: 99.60, year: '2025', round: 'CAP Round 3' }
     ],
     source: 'MHT-CET CAP Allotment Cutoffs',
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'rvce-bengaluru',
@@ -338,6 +338,6 @@ export const COLLEGES_DATA: College[] = [
       { branch: 'Computer Science and Engineering', category: 'GM', quota: 'COMEDK All India', openingRank: 180, closingRank: 490, year: '2025', round: 'Round 3' }
     ],
     source: 'KEA and COMEDK Allotment Matrices',
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   }
 ];

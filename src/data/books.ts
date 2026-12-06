@@ -21,7 +21,7 @@ export const BOOKS_DATA: Book[] = [
       { label: 'Amazon India', url: 'https://www.amazon.in/Concepts-Physics-Vol-1-2-2023-2024/dp/B0821M4Z9H', type: 'Amazon' },
       { label: 'Flipkart', url: 'https://www.flipkart.com/concepts-physics-h-c-verma-vol-1-vol-2-combo/p/itmfb2tqyzqfphrg', type: 'Flipkart' }
     ],
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'book-dc-pandey-series',
@@ -41,7 +41,7 @@ export const BOOKS_DATA: Book[] = [
       { label: 'Arihant Books Official', url: 'https://www.arihantbooks.com', type: 'Publisher' },
       { label: 'Amazon India', url: 'https://www.amazon.in/s?k=dc+pandey+physics+set', type: 'Amazon' }
     ],
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'book-irodov',
@@ -61,7 +61,7 @@ export const BOOKS_DATA: Book[] = [
       { label: 'CBS Publishers Official', url: 'https://www.cbspd.com', type: 'Publisher' },
       { label: 'Amazon India', url: 'https://www.amazon.in/Problems-General-Physics-I-Irodov/dp/8123902998', type: 'Amazon' }
     ],
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
 
   // ==================== CHEMISTRY BOOKS ====================
@@ -82,7 +82,7 @@ export const BOOKS_DATA: Book[] = [
     legitimateLinks: [
       { label: 'NCERT Official Portal (Free Legal Download)', url: 'https://ncert.nic.in/textbook.php', type: 'NCERT Official' }
     ],
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'book-n-awasthi-physical',
@@ -102,7 +102,7 @@ export const BOOKS_DATA: Book[] = [
       { label: 'Shri Balaji Publications Official', url: 'https://shribalajibooks.com', type: 'Publisher' },
       { label: 'Amazon India', url: 'https://www.amazon.in/Problems-Physical-Chemistry-Advanced-Awasthi/dp/B0CKW19L9R', type: 'Amazon' }
     ],
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'book-ms-chouhan-organic',
@@ -122,7 +122,7 @@ export const BOOKS_DATA: Book[] = [
       { label: 'Shri Balaji Publications Official', url: 'https://shribalajibooks.com', type: 'Publisher' },
       { label: 'Amazon India', url: 'https://www.amazon.in/Advanced-Problems-Organic-Chemistry-Advanced/dp/B0CKW18XF7', type: 'Amazon' }
     ],
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'book-jd-lee-inorganic',
@@ -142,7 +142,7 @@ export const BOOKS_DATA: Book[] = [
       { label: 'Wiley India Official', url: 'https://www.wileyindia.com', type: 'Publisher' },
       { label: 'Amazon India', url: 'https://www.amazon.in/Concise-Inorganic-Chemistry-JEE-Advanced/dp/8126564619', type: 'Amazon' }
     ],
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
 
   // ==================== MATHEMATICS BOOKS ====================
@@ -164,7 +164,7 @@ export const BOOKS_DATA: Book[] = [
       { label: 'Cengage India Official', url: 'https://www.cengage.co.in', type: 'Publisher' },
       { label: 'Amazon India', url: 'https://www.amazon.in/Cengage-Mathematics-Advanced-Set-Volumes/dp/9355734493', type: 'Amazon' }
     ],
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'book-rd-sharma-objective',
@@ -184,7 +184,7 @@ export const BOOKS_DATA: Book[] = [
       { label: 'Dhanpat Rai Official', url: 'https://dhanpatraipublications.com', type: 'Publisher' },
       { label: 'Amazon India', url: 'https://www.amazon.in/Objective-Mathematics-Engineering-Entrance-Examinations/dp/8194488828', type: 'Amazon' }
     ],
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'book-arihant-differential-calculus',
@@ -204,7 +204,7 @@ export const BOOKS_DATA: Book[] = [
       { label: 'Arihant Books Official', url: 'https://www.arihantbooks.com', type: 'Publisher' },
       { label: 'Amazon India', url: 'https://www.amazon.in/Skills-Mathematics-Differential-Calculus-Advanced/dp/9327192668', type: 'Amazon' }
     ],
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
 
   // ==================== EXAM-SPECIFIC & PYQ COMPENDIUMS ====================
@@ -226,7 +226,7 @@ export const BOOKS_DATA: Book[] = [
       { label: 'Disha Publication Official', url: 'https://www.dishapublication.com', type: 'Publisher' },
       { label: 'Amazon India', url: 'https://www.amazon.in/s?k=disha+jee+main+pyq', type: 'Amazon' }
     ],
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'book-arihant-mht-cet-prep',
@@ -246,7 +246,7 @@ export const BOOKS_DATA: Book[] = [
       { label: 'Arihant Official Portal', url: 'https://www.arihantbooks.com', type: 'Publisher' },
       { label: 'Amazon India', url: 'https://www.amazon.in/s?k=arihant+mht+cet+pcm', type: 'Amazon' }
     ],
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'book-disha-bitsat-guide',
@@ -266,6 +266,6 @@ export const BOOKS_DATA: Book[] = [
       { label: 'Disha Publication Official', url: 'https://www.dishapublication.com', type: 'Publisher' },
       { label: 'Amazon India', url: 'https://www.amazon.in/s?k=disha+bitsat+guide', type: 'Amazon' }
     ],
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   }
 ];

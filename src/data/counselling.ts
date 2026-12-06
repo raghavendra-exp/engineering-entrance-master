@@ -16,11 +16,11 @@ export const COUNSELLING_DATA: CounsellingBody[] = [
       'Dual Reporting: Seat acceptance fee payment and online document verification mandatory to retain allocated seat.',
       'Withdrawal from counselling allowed up to penultimate round with refund after processing deductions.'
     ],
-    eligibility: 'Valid rank in JEE Advanced 2026 (for IITs) or JEE Main 2026 CRL (for NITs/IIITs/GFTIs) + Class 12 75% aggregate (65% for SC/ST) or top 20 percentile in board.',
+    eligibility: 'Valid rank in JEE Advanced 2027 (for IITs) or JEE Main 2027 CRL (for NITs/IIITs/GFTIs) + Class 12 75% aggregate (65% for SC/ST) or top 20 percentile in board.',
     roundsCount: 5, // Typically 5 to 6 rounds followed by CSAB Special Rounds
     timeline: 'Commences typically within 4-7 days of JEE Advanced result declaration (June - July).',
     officialBrochureUrl: 'https://josaa.nic.in',
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'counselling-csab',
@@ -41,7 +41,7 @@ export const COUNSELLING_DATA: CounsellingBody[] = [
     roundsCount: 2,
     timeline: 'July - August (immediately after final JoSAA round).',
     officialBrochureUrl: 'https://csab.nic.in',
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'counselling-mht-cet-cap',
@@ -60,7 +60,7 @@ export const COUNSELLING_DATA: CounsellingBody[] = [
     roundsCount: 3,
     timeline: 'June - August.',
     officialBrochureUrl: 'https://cetcell.mahacet.org',
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'counselling-kea-karnataka',
@@ -79,7 +79,7 @@ export const COUNSELLING_DATA: CounsellingBody[] = [
     roundsCount: 3,
     timeline: 'June - August.',
     officialBrochureUrl: 'https://cetonline.karnataka.gov.in/kea',
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'counselling-wbjeeb',
@@ -98,7 +98,7 @@ export const COUNSELLING_DATA: CounsellingBody[] = [
     roundsCount: 3,
     timeline: 'July - August.',
     officialBrochureUrl: 'https://wbjeeb.nic.in',
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'counselling-uptac',
@@ -118,7 +118,7 @@ export const COUNSELLING_DATA: CounsellingBody[] = [
     roundsCount: 6,
     timeline: 'July - September.',
     officialBrochureUrl: 'https://uptac.admissions.nic.in',
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'counselling-jac-delhi',
@@ -138,7 +138,7 @@ export const COUNSELLING_DATA: CounsellingBody[] = [
     roundsCount: 5,
     timeline: 'June - July.',
     officialBrochureUrl: 'https://jacdelhi.admissions.nic.in',
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'counselling-bits-iteration',
@@ -147,7 +147,7 @@ export const COUNSELLING_DATA: CounsellingBody[] = [
     authority: 'Admissions Division, BITS Pilani',
     officialWebsite: 'https://www.bitsadmission.com',
     participatingInstitutes: 'BITS Pilani (Pilani Campus), BITS Pilani (K.K. Birla Goa Campus), BITS Pilani (Hyderabad Campus)',
-    admissionsThrough: ['BITSAT 2026 Total Score (out of 390)'],
+    admissionsThrough: ['BITSAT 2027 Total Score (out of 390)'],
     keyRules: [
       'Multi-round iterative seat allotment process.',
       'Candidates fill preference order across all branches in Pilani, Goa, and Hyderabad.',
@@ -158,6 +158,6 @@ export const COUNSELLING_DATA: CounsellingBody[] = [
     roundsCount: 6,
     timeline: 'July - August.',
     officialBrochureUrl: 'https://www.bitsadmission.com',
-    lastVerified: '2026-03-15'
+    lastVerified: '2026-12-06'
   }
 ];

@@ -44,8 +44,8 @@ interface MockPreset {
 const PRESET_MOCKS: MockPreset[] = [
   {
     id: 'jee-main-full-1',
-    title: 'JEE Main 2026 Comprehensive Mock 1',
-    hindiTitle: 'जेईई मेन 2026 संपूर्ण मॉक टेस्ट 1',
+    title: 'JEE Main 2027 Comprehensive Mock 1',
+    hindiTitle: 'जेईई मेन 2027 संपूर्ण मॉक टेस्ट 1',
     exam: 'JEE Main',
     durationMinutes: 180,
     markingScheme: { correct: 4, incorrect: -1, rules: '+4 for correct, -1 for incorrect, 0 if unattempted' },
@@ -133,6 +133,7 @@ export const MockTestsPage: React.FC = () => {
   const [selectedSubjectTab, setSelectedSubjectTab] = useState<SubjectName>('Physics');
   const [isFullScreen, setIsFullScreen] = useState<boolean>(false);
   const [filterTag, setFilterTag] = useState<string>('All');
+  const [rollNo] = useState<string>(() => `2027-EEM-${Math.floor(1000 + Math.random() * 9000)}`);
 
   // Solution review state
   const [reviewFilter, setReviewFilter] = useState<'All' | 'Correct' | 'Incorrect' | 'Unattempted'>('All');
@@ -1138,7 +1139,7 @@ export const MockTestsPage: React.FC = () => {
             {/* Quick Candidate Simulation Card */}
             <div className="p-3 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700/60 text-xs space-y-1 text-slate-600 dark:text-slate-400">
               <div className="font-bold text-slate-800 dark:text-slate-200">Candidate: Engineering Aspirant</div>
-              <div>Roll No: 2026-EEM-{Math.floor(1000 + Math.random() * 9000)}</div>
+              <div>Roll No: {rollNo}</div>
               <div>Paper: {activeTest.exam} Paper 1 (B.Tech)</div>
             </div>
           </div>

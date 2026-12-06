@@ -18,15 +18,15 @@ ZERO → FOUNDATION → SYLLABUS → CONCEPT → NCERT → PRACTICE → PYQ → 
 
 ## 🚀 Key Features & Capabilities
 
-### 1. Core Examination Coverage (18+ Entrances)
-- **National Level**: JEE Main, JEE Advanced, IAT (IISER Aptitude Test).
-- **State CETs**: MHT-CET (Maharashtra), WBJEE (West Bengal), KCET (Karnataka), COMEDK UGET (Karnataka Private), KEAM (Kerala), GUJCET (Gujarat), AP EAPCET (Andhra Pradesh), TS EAPCET (Telangana), OJEE (Odisha).
-- **University Entrances**: BITSAT (BITS Pilani), VITEEE (VIT), MET (Manipal), SRMJEEE (SRM), AEEE (Amrita), KIITEE (KIIT).
+### 1. Core Examination Coverage (20+ Entrances across 2025–2027 Cycles)
+- **National Level**: JEE Main (2027, 2026, 2025 archives), JEE Advanced (2027 IIT Delhi, 2026), IAT (IISER Aptitude Test).
+- **State CETs**: MHT-CET (Maharashtra), WBJEE (West Bengal), KCET (Karnataka), COMEDK UGET (Karnataka Private), KEAM (Kerala), GUJCET (Gujarat), AP EAPCET (Andhra Pradesh), TG EAPCET (Telangana), OJEE (Odisha).
+- **University Entrances**: BITSAT (BITS Pilani), VITEEE (VIT), MET (Manipal), SRMJEEE (SRM), AEEE (Amrita), KIITEE (KIIT), IIIT-H UGEE (IIIT Hyderabad Dual Degree).
 - **Distinct Admission Portals**: Clearly designated JEE-based admission processes (UPTAC - Uttar Pradesh, JAC Delhi - DTU/NSUT/IGDTUW).
 - Multi-dimensional side-by-side exam comparison table.
 
 ### 2. 1,048+ Question Bank with Dynamic Integrity
-- **Dynamic Counters**: Exact question counts (`1,048` total questions, `426` verified PYQs) computed directly from the live database.
+- **Dynamic Counters**: Exact question counts (`1,048` total questions: `754` verified PYQs and `294` original PYQ-style questions) computed directly from the live database.
 - **Strict Distinction**: Every question carries either a `verified-pyq` badge (with official exam shift and session) or an `original-pyq-style` tag.
 - **10 Practice Modes**:
   1. Chapter-Wise Practice

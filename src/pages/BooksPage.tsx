@@ -13,18 +13,23 @@ import {
 } from 'lucide-react';
 
 export const BooksPage: React.FC = () => {
-  const { language, setBreadcrumbs } = useApp();
+  const { language, setBreadcrumbs, currentRoute } = useApp();
 
   const [subjectFilter, setSubjectFilter] = useState<SubjectName | 'All'>('All');
   const [difficultyFilter, setDifficultyFilter] = useState<string>('All');
   const [search, setSearch] = useState('');
 
   useEffect(() => {
+    const queryPart = currentRoute.split('?')[1] || '';
+    const params = new URLSearchParams(queryPart);
+    const q = params.get('search');
+    if (q) setSearch(q);
+
     setBreadcrumbs([
       { label: 'Home', hindiLabel: 'होम', route: 'home' },
       { label: 'Engineering Entrance Book Library', hindiLabel: 'संदर्भ पुस्तक पुस्तकालय', route: 'books' }
     ]);
-  }, [setBreadcrumbs]);
+  }, [currentRoute, setBreadcrumbs]);
 
   const filteredBooks = BOOKS_DATA.filter(b => {
     if (subjectFilter !== 'All' && b.subject !== 'All' && b.subject !== subjectFilter) return false;

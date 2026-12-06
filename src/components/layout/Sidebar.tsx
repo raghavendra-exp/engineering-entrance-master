@@ -44,7 +44,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpenMobile, onCloseMobile })
       title: language === 'hi' ? 'मुख्य नेविगेशन' : 'Main Portal',
       items: [
         { id: 'home', label: 'Dashboard', hindi: 'डैशबोर्ड', icon: Home },
-        { id: 'exams', label: 'All Exams (18+)', hindi: 'सभी परीक्षाएं (18+)', icon: Award, badge: 'Active' },
+        { id: 'exams', label: 'All Exams (20+)', hindi: 'सभी परीक्षाएं (20+)', icon: Award, badge: '2027' },
         { id: 'compare-exams', label: 'Compare Exams', hindi: 'परीक्षा तुलना', icon: Scale }
       ]
     },

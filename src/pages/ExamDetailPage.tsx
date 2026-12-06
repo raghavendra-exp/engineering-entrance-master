@@ -40,16 +40,20 @@ export const ExamDetailPage: React.FC<ExamDetailPageProps> = ({ examId }) => {
   }, [exam, setBreadcrumbs]);
 
   const relevantColleges = COLLEGES_DATA.filter(c =>
-    c.admissionExams.some(ae => ae.toLowerCase().includes(exam.shortName.toLowerCase()))
+    c.admissionExams.some(ae => {
+      const normalizedShort = exam.shortName.replace('TG ', '').replace('IIIT-H ', '').toLowerCase();
+      return ae.toLowerCase().includes(normalizedShort) || ae.toLowerCase().includes(exam.shortName.toLowerCase());
+    })
   );
 
   const relevantBooks = BOOKS_DATA.filter(b =>
     b.examTargets.some(et => et.toLowerCase().includes(exam.shortName.toLowerCase()) || et === 'JEE Main')
   );
 
-  const relevantUpdates = UPDATES_DATA.filter(u =>
-    u.examId === exam.examId || u.examName.toLowerCase().includes(exam.shortName.toLowerCase())
-  );
+  const relevantUpdates = UPDATES_DATA.filter(u => {
+    const baseCode = exam.shortName.split(' ')[0].toLowerCase();
+    return u.examId === exam.examId || u.examName.toLowerCase().includes(baseCode);
+  });
 
   return (
     <div className="space-y-8 pb-16">
@@ -403,6 +407,40 @@ export const ExamDetailPage: React.FC<ExamDetailPageProps> = ({ examId }) => {
                 <div className="text-[11px] text-slate-400">
                   Counselling: {c.counsellingAuthority}
                 </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {/* Latest Updates for this Exam */}
+      {relevantUpdates.length > 0 && (
+        <div className="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs space-y-3">
+          <div className="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
+            <div className="flex items-center gap-2">
+              <AlertCircle className="w-5 h-5 text-blue-600 dark:text-blue-400" />
+              <h2 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+                {language === 'hi' ? 'नवीनतम आधिकारिक सूचनाएं' : 'Latest Official Notifications'}
+              </h2>
+            </div>
+            <button
+              onClick={() => navigate('updates')}
+              className="text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              All Exam Updates →
+            </button>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+            {relevantUpdates.slice(0, 2).map(upd => (
+              <div key={upd.id} className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 space-y-1">
+                <div className="flex items-center justify-between text-[11px]">
+                  <span className="font-bold text-blue-600 dark:text-blue-400">{upd.category}</span>
+                  <span className="text-slate-400">{upd.date}</span>
+                </div>
+                <div className="text-xs font-bold text-slate-900 dark:text-white">
+                  {language === 'hi' ? upd.hindiHeadline : upd.headline}
+                </div>
+                <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-2">{upd.shortSummary}</p>
               </div>
             ))}
           </div>

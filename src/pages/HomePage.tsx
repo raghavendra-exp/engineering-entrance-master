@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { useApp } from '../context/AppContext';
-import { EXAMS_DATA } from '../data/exams';
+import { EXAMS_2027 } from '../data/exams';
 import { TOTAL_QUESTIONS_COUNT, VERIFIED_PYQS_COUNT } from '../data/questions';
 import { UPDATES_DATA } from '../data/updates';
 import {
@@ -54,7 +54,7 @@ export const HomePage: React.FC = () => {
       hindiTitle: 'जेईई मेन',
       sub: 'B.E./B.Tech • B.Arch • B.Planning',
       desc: 'National Testing Agency • Session 1 & 2 • 300 Marks (+4/-1)',
-      route: 'exam/JEE-MAIN-2026',
+      route: 'exam/JEE-MAIN-2027',
       badge: 'National',
       gradient: 'from-blue-600 to-indigo-700'
     },
@@ -62,9 +62,9 @@ export const HomePage: React.FC = () => {
       id: 'jee-advanced',
       title: 'JEE ADVANCED',
       hindiTitle: 'जेईई एडवांस्ड',
-      sub: 'IIT Admission Pathway',
+      sub: 'IIT Delhi • May 23, 2027',
       desc: 'Paper 1 & Paper 2 • Top 2,50,000 Candidates • Multi-Correct & Numerical',
-      route: 'exam/JEE-ADV-2026',
+      route: 'exam/JEE-ADV-2027',
       badge: 'Premier IIT',
       gradient: 'from-amber-600 to-orange-700'
     },
@@ -82,7 +82,7 @@ export const HomePage: React.FC = () => {
       id: 'university-exams',
       title: 'UNIVERSITY EXAMS',
       hindiTitle: 'विश्वविद्यालय परीक्षाएं',
-      sub: 'BITSAT • VITEEE • MET • SRMJEEE • AEEE',
+      sub: 'BITSAT • VITEEE • UGEE • MET • SRMJEEE',
       desc: 'Autonomous institution entrance tests & merit iterations',
       route: 'exams?tab=university',
       badge: 'Autonomous',
@@ -201,7 +201,7 @@ export const HomePage: React.FC = () => {
               onClick={() => navigate('exams')}
               className="flex items-center gap-2 px-4 py-3 rounded-xl text-slate-300 hover:text-white text-sm font-medium transition-colors"
             >
-              <span>{language === 'hi' ? 'सभी 18+ परीक्षाएं देखें' : 'Explore All 18+ Exams'}</span>
+              <span>{language === 'hi' ? `सभी ${EXAMS_2027.length}+ परीक्षाएं देखें` : `Explore All ${EXAMS_2027.length}+ Exams`}</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </button>
           </div>
@@ -230,7 +230,7 @@ export const HomePage: React.FC = () => {
 
         <div className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs">
           <div className="text-2xl sm:text-3xl font-black text-emerald-600 dark:text-emerald-400">
-            {EXAMS_DATA.length}+
+            {EXAMS_2027.length}+
           </div>
           <div className="text-xs font-semibold text-slate-800 dark:text-slate-200 mt-1">
             {language === 'hi' ? 'प्रमुख प्रवेश परीक्षाएं' : 'Major Covered Exams'}

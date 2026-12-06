@@ -16,7 +16,7 @@ import {
 } from 'lucide-react';
 
 export const CollegesPage: React.FC = () => {
-  const { language, setBreadcrumbs } = useApp();
+  const { language, setBreadcrumbs, currentRoute } = useApp();
 
   const [selectedType, setSelectedType] = useState<string>('All');
   const [selectedState, setSelectedState] = useState<string>('All');
@@ -24,11 +24,16 @@ export const CollegesPage: React.FC = () => {
   const [selectedCollegeForCutoffs, setSelectedCollegeForCutoffs] = useState<College | null>(null);
 
   useEffect(() => {
+    const queryPart = currentRoute.split('?')[1] || '';
+    const params = new URLSearchParams(queryPart);
+    const q = params.get('search');
+    if (q) setSearchQuery(q);
+
     setBreadcrumbs([
       { label: 'Home', hindiLabel: 'होम', route: 'home' },
       { label: 'Colleges & Cutoff Explorer', hindiLabel: 'कॉलेज और कटऑफ खोजक', route: 'colleges' }
     ]);
-  }, [setBreadcrumbs]);
+  }, [currentRoute, setBreadcrumbs]);
 
   // Extract states list
   const stateList = Array.from(new Set(COLLEGES_DATA.map(c => c.state))).sort();

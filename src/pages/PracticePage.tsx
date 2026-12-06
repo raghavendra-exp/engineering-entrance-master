@@ -30,7 +30,7 @@ import {
 } from 'lucide-react';
 
 export const PracticePage: React.FC = () => {
-  const { language, setBreadcrumbs, addToErrorNotebook, errorNotebook } = useApp();
+  const { language, setBreadcrumbs, addToErrorNotebook, errorNotebook, currentRoute } = useApp();
 
   // Mode and Filter state
   const [selectedSubject, setSelectedSubject] = useState<SubjectName | 'All'>('All');
@@ -49,19 +49,28 @@ export const PracticePage: React.FC = () => {
   const [mistakeNote, setMistakeNote] = useState<string>('');
 
   useEffect(() => {
-    // Check URL params
-    const hash = window.location.hash;
-    if (hash.includes('mode=pyq')) setSelectedSourceType('verified-pyq');
-    if (hash.includes('chapter=')) {
-      const match = hash.match(/chapter=([^&]+)/);
-      if (match) setSearchQuery(decodeURIComponent(match[1]));
+    const queryPart = currentRoute.split('?')[1] || '';
+    const params = new URLSearchParams(queryPart);
+    if (params.get('mode') === 'pyq') {
+      setSelectedSourceType('verified-pyq');
+    } else if (currentRoute === 'practice') {
+      setSelectedSourceType('All');
+    }
+    const chapterParam = params.get('chapter');
+    const qParam = params.get('q');
+    if (chapterParam) {
+      setSearchQuery(chapterParam);
+      setCurrentIndex(0);
+    } else if (qParam) {
+      setSearchQuery(qParam);
+      setCurrentIndex(0);
     }
 
     setBreadcrumbs([
       { label: 'Home', hindiLabel: 'होम', route: 'home' },
       { label: 'Practice & PYQ Engine', hindiLabel: 'अभ्यास एवं PYQ इंजन', route: 'practice' }
     ]);
-  }, [setBreadcrumbs]);
+  }, [currentRoute, setBreadcrumbs]);
 
   // Evaluate Question Pool based on filters or mode
   let questionPool: Question[] = [];

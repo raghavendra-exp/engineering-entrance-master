@@ -1,15 +1,16 @@
 import React, { useState, useEffect } from 'react';
 import { useApp } from '../context/AppContext';
-import { EXAMS_DATA } from '../data/exams';
-import { Scale, Check, X, ExternalLink, ArrowRight } from 'lucide-react';
+import { EXAMS_DATA, EXAMS_2027 } from '../data/exams';
+import { Scale, Check, ExternalLink } from 'lucide-react';
 
 export const CompareExamsPage: React.FC = () => {
-  const { language, setBreadcrumbs, navigate } = useApp();
+  const { language, setBreadcrumbs } = useApp();
 
+  const [showArchive, setShowArchive] = useState(false);
   const [selectedExamIds, setSelectedExamIds] = useState<string[]>([
-    'JEE-MAIN-2026',
-    'BITSAT-2026',
-    'MHT-CET-2026'
+    'JEE-MAIN-2027',
+    'BITSAT-2027',
+    'MHT-CET-2027'
   ]);
 
   useEffect(() => {
@@ -56,11 +57,19 @@ export const CompareExamsPage: React.FC = () => {
 
       {/* Select Exam Badges Bar */}
       <div className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs space-y-2">
-        <span className="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider block">
-          Select 2 to 4 exams to compare:
-        </span>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <span className="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider">
+            Select 2 to 4 exams to compare:
+          </span>
+          <button
+            onClick={() => setShowArchive(prev => !prev)}
+            className="text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline"
+          >
+            {showArchive ? 'Show 2027 Cycle Only' : 'Include Historical Archives (2025–2026)'}
+          </button>
+        </div>
         <div className="flex flex-wrap gap-2">
-          {EXAMS_DATA.map(e => {
+          {(showArchive ? EXAMS_DATA : EXAMS_2027).map(e => {
             const isSelected = selectedExamIds.includes(e.examId);
             return (
               <button
@@ -73,7 +82,7 @@ export const CompareExamsPage: React.FC = () => {
                 }`}
               >
                 {isSelected ? <Check className="w-3.5 h-3.5" /> : null}
-                <span>{e.shortName}</span>
+                <span>{e.shortName} ({e.year})</span>
               </button>
             );
           })}

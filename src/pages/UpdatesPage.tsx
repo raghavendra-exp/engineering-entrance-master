@@ -1,16 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { useApp } from '../context/AppContext';
 import { UPDATES_DATA } from '../data/updates';
-import type { NotificationUpdate } from '../types';
 import {
   Bell,
   ExternalLink,
   Calendar,
   Filter,
-  CheckCircle2,
   AlertCircle,
-  Search,
-  Sparkles
+  Search
 } from 'lucide-react';
 
 export const UpdatesPage: React.FC = () => {

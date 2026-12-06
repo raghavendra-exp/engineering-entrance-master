@@ -29,17 +29,11 @@ import { DashboardPage } from './pages/DashboardPage';
 
 import {
   ShieldCheck,
-  Compass,
-  Heart,
-  ExternalLink,
-  BookOpen,
-  Award,
-  Layers,
-  Sparkles
+  ExternalLink
 } from 'lucide-react';
 
 const AppContent: React.FC = () => {
-  const { currentRoute, navigate, language } = useApp();
+  const { currentRoute, navigate } = useApp();
   const [mobileSidebarOpen, setMobileSidebarOpen] = useState<boolean>(false);
 
   // Parse route and parameters

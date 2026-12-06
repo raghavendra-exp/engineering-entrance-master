@@ -16,23 +16,25 @@ import {
 } from 'lucide-react';
 
 export const SyllabusPage: React.FC = () => {
-  const { language, navigate, setBreadcrumbs } = useApp();
+  const { language, navigate, setBreadcrumbs, currentRoute } = useApp();
 
   const [activeSubject, setActiveSubject] = useState<SubjectName>('Physics');
   const [classFilter, setClassFilter] = useState<'all' | '11' | '12'>('all');
   const [search, setSearch] = useState('');
 
   useEffect(() => {
-    // Check url search params if any
-    const hash = window.location.hash;
-    if (hash.includes('subject=Chemistry')) setActiveSubject('Chemistry');
-    if (hash.includes('subject=Mathematics')) setActiveSubject('Mathematics');
+    const queryPart = currentRoute.split('?')[1] || '';
+    const params = new URLSearchParams(queryPart);
+    const subj = params.get('subject');
+    if (subj === 'Physics' || subj === 'Chemistry' || subj === 'Mathematics') {
+      setActiveSubject(subj);
+    }
 
     setBreadcrumbs([
       { label: 'Home', hindiLabel: 'होम', route: 'home' },
       { label: 'PCM Syllabus Master', hindiLabel: 'पीसीएम पाठ्यक्रम मास्टर', route: 'syllabus' }
     ]);
-  }, [setBreadcrumbs]);
+  }, [currentRoute, setBreadcrumbs]);
 
   const filteredChapters = SYLLABUS_DATA.filter(ch => {
     if (ch.subject !== activeSubject) return false;

@@ -1,6 +1,6 @@
 import React from 'react';
 import { useApp } from '../../context/AppContext';
-import { Search, Sun, Moon, Globe, Menu, ShieldCheck, Compass, Sparkles } from 'lucide-react';
+import { Search, Sun, Moon, Globe, Menu, Compass, Sparkles } from 'lucide-react';
 
 interface HeaderProps {
   onToggleSidebar?: () => void;
@@ -39,7 +39,7 @@ export const Header: React.FC<HeaderProps> = ({ onToggleSidebar }) => {
                   <span className="hidden sm:inline">ENGINEERING ENTRANCE MASTER</span>
                 </span>
                 <span className="hidden sm:inline-block px-1.5 py-0.5 text-[10px] font-bold bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/30 rounded">
-                  2026
+                  2027
                 </span>
               </div>
               <p className="text-[10px] sm:text-xs text-slate-500 dark:text-slate-400 truncate max-w-[100px] sm:max-w-xs">
